@@ -16,4 +16,4 @@ Pastikan Flutter SDK sudah terinstall dan terkonfigurasi dengan baik. ketik di t
 
 
 ## Screenshot Halaman Utama
-image-2.png
+![Halaman Utama](image-2.png)
